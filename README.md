@@ -2,7 +2,7 @@
 
 **Desenvolvedor Full-Stack & Engenheiro de Dados | Engenharia da Computação @ UFPE**
 
-Construo sistemas back-end escaláveis, microsserviços orientados a eventos e pipelines automatizados de dados. Foco em arquitetura limpa (Service-Repository, DTOs tipados), processamento assíncrono e resolução de gargalos operacionais reais através da engenharia de software.
+Construo sistemas back-end escaláveis, microsserviços orientados a eventos e pipelines automatizados de dados. Foco em arquitetura limpa, processamento assíncrono e resolução de gargalos operacionais reais através da engenharia de software.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-brito-9a3145312)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thrbrito4@gmail.com)
