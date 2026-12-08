@@ -51,7 +51,7 @@ Construo sistemas back-end escaláveis, microsserviços orientados a eventos e p
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
 | **[E-Commerce Microservices](https://github.com/Ypisds/ecommerce-microsservices)** | Plataforma distribuída com API Gateway, armazenamento de objetos S3-compatível, migrations versionadas e front-end reativo. | `Java` `Spring Boot` `PostgreSQL` `MinIO` `Nginx` `Angular` |
-| **[FastResources](https://github.com/Ypisds)** | Hub educacional full-stack com autenticação OAuth2/JWT, integração com LLMs e pipelines automatizados de CI/CD. | `Python` `FastAPI` `React` `TypeScript` `Docker` |
+| **[FastResources](https://github.com/Ypisds/resources-frontend)** | Hub educacional full-stack com autenticação OAuth2/JWT, integração com LLMs e pipelines automatizados de CI/CD. | `Python` `FastAPI` `React` `TypeScript` `Docker` |
 
 ---
 
