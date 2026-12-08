@@ -52,9 +52,3 @@ Construo sistemas back-end escaláveis, microsserviços orientados a eventos e p
 | :--- | :--- | :--- |
 | **[E-Commerce Microservices](https://github.com/Ypisds/ecommerce-microsservices)** | Plataforma distribuída com API Gateway, armazenamento de objetos S3-compatível, migrations versionadas e front-end reativo. | `Java` `Spring Boot` `PostgreSQL` `MinIO` `Nginx` `Angular` |
 | **[FastResources](https://github.com/Ypisds/resources-frontend)** | Hub educacional full-stack com autenticação OAuth2/JWT, integração com LLMs e pipelines automatizados de CI/CD. | `Python` `FastAPI` `React` `TypeScript` `Docker` |
-
----
-
-### 📈 Atividade no GitHub
-
-<img src="./github-metrics.svg" alt="Métricas do GitHub de Thiago Brito" />
