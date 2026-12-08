@@ -11,10 +11,9 @@ Construo sistemas back-end escaláveis, microsserviços orientados a eventos e p
 
 ### 👨‍💻 Sobre mim
 
-- 🎓 Graduando em **Engenharia da Computação** no **Centro de Informática (CIn - UFPE)** *(Previsão de conclusão: Abr/2027)*.
+- 🎓 Graduando em **Engenharia da Computação** no **Centro de Informática (CIn - UFPE)**.
 - 💻 **Desenvolvedor Full-Stack @ V-Lab (UFPE):** Atuação no desenvolvimento de microsserviços e aplicações web com **Java/Spring Boot**, **PHP/Laravel** e **Angular/TypeScript**. Arquitetei um fluxo assíncrono de geração automatizada de relatórios com **RabbitMQ** e templates Blade, reduzindo custos operacionais manuais.
 - 📊 **Engenheiro de Dados:** Automação de rotinas institucionais de ETL em **Python**, integração de bancos **Oracle** e relacionais, e construção de dashboards interativos de BI em parceria com a UFPE.
-- 🚀 **Aberto a oportunidades:** Buscando posições de **Desenvolvedor Back-end ou Full-Stack Júnior**, com foco no ecossistema **Java/Spring** e sistemas distribuídos.
 
 ---
 
